@@ -1,0 +1,12 @@
+2025-10-30 12:14:50,258 - ERROR - Prediction error
+Traceback (most recent call last):
+  File "C:\Users\Neevisha\Downloads\ADS Lab 8\src\app.py", line 47, in predict
+    preds = model.predict(X)
+  File "C:\Users\Neevisha\Downloads\ADS Lab 8\.venv\lib\site-packages\sklearn\pipeline.py", line 788, in predict
+    Xt = transform.transform(Xt)
+  File "C:\Users\Neevisha\Downloads\ADS Lab 8\.venv\lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\Neevisha\Downloads\ADS Lab 8\.venv\lib\site-packages\sklearn\compose\_column_transformer.py", line 1085, in transform
+    raise ValueError(f"columns are missing: {diff}")
+ValueError: columns are missing: {'sepal_length', 'petal_length', 'sepal_width', 'petal_width'}
+2025-10-30 12:15:24,665 - INFO - predict request ip=127.0.0.1 features={'sepal_length': 5.1, 'sepal_width': 3.5, 'petal_length': 1.4, 'petal_width': 0.2} pred=['Iris-setosa'] latency=0.0148
